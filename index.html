@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Fathima &amp; Savad Nikkah</title>
+<meta name="claude:search" content="A mobile wedding invitation for the Nikkah of Fathima and Savad. Burgundy and gold, with an opening cover, countdown, venue map link and scratch-to-reveal card.">
+<link href="https://fonts.googleapis.com/css2?family=Amiri&family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Great+Vibes&family=Tangerine:wght@700&family=Noto+Serif+Malayalam&display=swap" rel="stylesheet">
+<style>
+:root{--wine:#3d0c15;--wine2:#5a1622;--gold:#d8b46a;--cream:#f7efe2}
+*{margin:0;padding:0;box-sizing:border-box}html{scroll-behavior:smooth}
+body{background:#24060c;color:var(--wine);font:400 19px/1.55 'Cormorant Garamond',serif;text-align:center}
+main{max-width:480px;margin:auto;background:var(--cream);overflow:hidden}
+section{min-height:70vh;padding:64px 26px;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:14px}
+.dark{background:radial-gradient(circle at 50% 30%,var(--wine2),var(--wine));color:var(--cream)}
+.script{font:400 58px/1.25 'Great Vibes',cursive}.ar{font:400 27px/2 'Amiri',serif;direction:rtl}
+.small{letter-spacing:.22em;text-transform:uppercase;font-size:14px}.gold{color:var(--gold)}
+hr{width:130px;height:1px;border:0;background:linear-gradient(90deg,transparent,var(--gold),transparent)}
+a.btn,button{font:600 17px 'Cormorant Garamond',serif;letter-spacing:.08em;padding:12px 26px;border-radius:40px;border:1px solid var(--gold);background:var(--gold);color:var(--wine);text-decoration:none;cursor:pointer}
+.rise{opacity:0;transform:translateY(24px);transition:1s}.seen .rise{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style></head><body>
+
+<style>
+#cover{position:fixed;inset:0;z-index:5;display:flex;justify-content:center;perspective:1400px;overflow:hidden;transition:opacity .7s,visibility .7s}
+#cover.gone{opacity:0;visibility:hidden}
+.doors{position:relative;width:100%;max-width:480px;height:100%;transform-style:preserve-3d;transition:transform 2.4s cubic-bezier(.6,0,.3,1)}
+.leaf{position:absolute;top:0;bottom:0;width:50%;background:repeating-linear-gradient(90deg,#0000 0 22px,#0000002e 22px 24px),linear-gradient(90deg,#3d0c15,#6b1c28,#4a101b);border:4px solid #c9a35a;transition:transform 2.4s cubic-bezier(.6,0,.3,1),filter 2.4s;display:flex;flex-direction:column;gap:14px;padding:18px 14px}
+.lf{left:0;transform-origin:left}.rt{right:0;transform-origin:right}
+.pane{flex:1;border:2px solid #c9a35a;box-shadow:inset 0 0 0 6px #3d0c15,inset 0 0 0 7px #c9a35a88;background:radial-gradient(circle,#d8b46a55 0 3px,#0000 4px) 0 0/26px 26px}
+.pane:first-child{flex:1.7;border-radius:200px 0 6px 6px}.rt .pane:first-child{border-radius:0 200px 6px 6px}
+.ring{position:absolute;top:56%;width:34px;height:34px;border:5px solid #d8b46a;border-radius:50%;box-shadow:0 3px 8px #0008}
+.lf .ring{right:12px}.rt .ring{left:12px}
+.sign{position:absolute;z-index:2;left:50%;top:50%;translate:-50% -50%;width:min(76%,300px);background:#f7ecd4;color:var(--wine);border:3px double #a8813a;border-radius:150px 150px 14px 14px;padding:42px 14px 22px;display:flex;flex-direction:column;align-items:center;gap:8px;box-shadow:0 12px 30px #000a;transition:opacity .5s}
+.open .lf{transform:rotateY(-108deg);filter:brightness(.55)}.open .rt{transform:rotateY(108deg);filter:brightness(.55)}
+.open .doors{transform:scale(1.12)}.open .sign{opacity:0;pointer-events:none}
+.petal{position:fixed;top:-20px;width:11px;height:15px;border-radius:80% 0 80% 0;background:#e9a5ae;z-index:6;pointer-events:none;animation:fall linear infinite}
+@keyframes fall{to{transform:translate(60px,105vh) rotate(540deg)}}
+#mute{position:fixed;right:14px;bottom:14px;z-index:7;width:46px;height:46px;padding:0;border-radius:50%}
+</style>
+<div id="cover"><div class="doors">
+<div class="leaf lf"><div class="pane"></div><div class="pane"></div><i class="ring"></i></div>
+<div class="leaf rt"><div class="pane"></div><div class="pane"></div><i class="ring"></i></div>
+<div class="sign"><p class="ar" style="font-size:22px">السَّلَامُ عَلَيْكُمْ</p><p class="script">Fathima<br>&amp; Savad</p><p class="small">03 . 01 . 2027</p><button id="open">Open the Door</button></div>
+</div></div>
+<button id="mute" hidden aria-label="Music on or off">♫</button>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+<symbol id="lamp" viewBox="0 0 40 150"><path d="M20 0V62" stroke="#8a6425" stroke-width="1.5"/><circle cx="20" cy="102" r="20" fill="#ffd879" opacity=".35"/><path d="M11 72Q20 56 29 72Z" fill="#a8813a"/><path d="M8 75H32L36 102L27 126H13L4 102Z" fill="#ffe3a0" stroke="#8a6425" stroke-width="2.5"/><path d="M14 75L12 102L17 126M26 75L28 102L23 126M4 102H36" fill="none" stroke="#8a6425" stroke-width="1.2"/><path d="M13 128H27L20 142Z" fill="#a8813a"/></symbol>
+<symbol id="fly" viewBox="-30 -24 60 48"><g fill="#fffdf6" stroke="#c9a35a"><path d="M0 0C-6-24-32-24-27-6C-25 2-10 3 0 0C-18 2-22 22-10 20C-3 19 0 8 0 0"/><path d="M0 0C6-24 32-24 27-6C25 2 10 3 0 0C18 2 22 22 10 20C3 19 0 8 0 0"/></g><path d="M0-8V12" stroke="#6b4a1c" stroke-width="2"/></symbol>
+<symbol id="fanA" viewBox="-50 -50 100 100"><circle r="50" fill="#7a1c28"/><path d="M-6 -30L0 -46L6 -30Z" fill="#f3e3c2" transform="rotate(0.0)"/><path d="M-6 -30L0 -46L6 -30Z" fill="#f3e3c2" transform="rotate(22.5)"/><path d="M-6 -30L0 -46L6 -30Z" fill="#f3e3c2" transform="rotate(45.0)"/><path d="M-6 -30L0 -46L6 -30Z" fill="#f3e3c2" transform="rotate(67.5)"/><path d="M-6 -30L0 -46L6 -30Z" fill="#f3e3c2" transform="rotate(90.0)"/><path d="M-6 -30L0 -46L6 -30Z" fill="#f3e3c2" transform="rotate(112.5)"/><path d="M-6 -30L0 -46L6 -30Z" fill="#f3e3c2" transform="rotate(135.0)"/><path d="M-6 -30L0 -46L6 -30Z" fill="#f3e3c2" transform="rotate(157.5)"/><path d="M-6 -30L0 -46L6 -30Z" fill="#f3e3c2" transform="rotate(180.0)"/><path d="M-6 -30L0 -46L6 -30Z" fill="#f3e3c2" transform="rotate(202.5)"/><path d="M-6 -30L0 -46L6 -30Z" fill="#f3e3c2" transform="rotate(225.0)"/><path d="M-6 -30L0 -46L6 -30Z" fill="#f3e3c2" transform="rotate(247.5)"/><path d="M-6 -30L0 -46L6 -30Z" fill="#f3e3c2" transform="rotate(270.0)"/><path d="M-6 -30L0 -46L6 -30Z" fill="#f3e3c2" transform="rotate(292.5)"/><path d="M-6 -30L0 -46L6 -30Z" fill="#f3e3c2" transform="rotate(315.0)"/><path d="M-6 -30L0 -46L6 -30Z" fill="#f3e3c2" transform="rotate(337.5)"/><circle r="10" fill="none" stroke="#f3e3c2" stroke-width="1.5" stroke-dasharray="4 3"/><circle r="18" fill="none" stroke="#f3e3c2" stroke-width="1.5" stroke-dasharray="4 3"/><circle r="26" fill="none" stroke="#f3e3c2" stroke-width="1.5" stroke-dasharray="4 3"/><circle r="4" fill="#f3e3c2"/></symbol>
+<symbol id="fanB" viewBox="-50 -50 100 100"><circle r="50" fill="#e8d2a4"/><path d="M-6 -30L0 -46L6 -30Z" fill="#7a1c28" transform="rotate(0.0)"/><path d="M-6 -30L0 -46L6 -30Z" fill="#7a1c28" transform="rotate(22.5)"/><path d="M-6 -30L0 -46L6 -30Z" fill="#7a1c28" transform="rotate(45.0)"/><path d="M-6 -30L0 -46L6 -30Z" fill="#7a1c28" transform="rotate(67.5)"/><path d="M-6 -30L0 -46L6 -30Z" fill="#7a1c28" transform="rotate(90.0)"/><path d="M-6 -30L0 -46L6 -30Z" fill="#7a1c28" transform="rotate(112.5)"/><path d="M-6 -30L0 -46L6 -30Z" fill="#7a1c28" transform="rotate(135.0)"/><path d="M-6 -30L0 -46L6 -30Z" fill="#7a1c28" transform="rotate(157.5)"/><path d="M-6 -30L0 -46L6 -30Z" fill="#7a1c28" transform="rotate(180.0)"/><path d="M-6 -30L0 -46L6 -30Z" fill="#7a1c28" transform="rotate(202.5)"/><path d="M-6 -30L0 -46L6 -30Z" fill="#7a1c28" transform="rotate(225.0)"/><path d="M-6 -30L0 -46L6 -30Z" fill="#7a1c28" transform="rotate(247.5)"/><path d="M-6 -30L0 -46L6 -30Z" fill="#7a1c28" transform="rotate(270.0)"/><path d="M-6 -30L0 -46L6 -30Z" fill="#7a1c28" transform="rotate(292.5)"/><path d="M-6 -30L0 -46L6 -30Z" fill="#7a1c28" transform="rotate(315.0)"/><path d="M-6 -30L0 -46L6 -30Z" fill="#7a1c28" transform="rotate(337.5)"/><circle r="10" fill="none" stroke="#7a1c28" stroke-width="1.5" stroke-dasharray="4 3"/><circle r="18" fill="none" stroke="#7a1c28" stroke-width="1.5" stroke-dasharray="4 3"/><circle r="26" fill="none" stroke="#7a1c28" stroke-width="1.5" stroke-dasharray="4 3"/><circle r="4" fill="#7a1c28"/></symbol></svg>
+<main>
+<section class="rug"><style>
+.rug{background:url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20width%3D%2748%27%20height%3D%2748%27%3E%3Crect%20width%3D%2748%27%20height%3D%2748%27%20fill%3D%27%235a1622%27/%3E%3Cpath%20d%3D%27M24%203L45%2024L24%2045L3%2024Z%27%20fill%3D%27none%27%20stroke%3D%27%23c9a35a%27%20stroke-width%3D%271.5%27/%3E%3Cpath%20d%3D%27M24%2013L35%2024L24%2035L13%2024Z%27%20fill%3D%27%238c2a32%27/%3E%3Ccircle%20cx%3D%2724%27%20cy%3D%2724%27%20r%3D%274%27%20fill%3D%27%23e8d2a4%27/%3E%3Cg%20fill%3D%27%23e8d2a4%27%3E%3Ccircle%20r%3D%273%27/%3E%3Ccircle%20cx%3D%2748%27%20r%3D%273%27/%3E%3Ccircle%20cy%3D%2748%27%20r%3D%273%27/%3E%3Ccircle%20cx%3D%2748%27%20cy%3D%2748%27%20r%3D%273%27/%3E%3C/g%3E%3C/svg%3E");padding:22px 14px;min-height:100vh;min-height:100svh}
+.door{position:relative;width:100%;flex:1;border-radius:220px 220px 10px 10px;background:radial-gradient(circle at 50% 35%,#fffaf0,#f1ddb8);border:3px solid #c9a35a;box-shadow:inset 0 0 0 8px #f7ead0,inset 0 0 0 10px #c9a35a88,0 10px 30px #0007;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;padding:110px 24px 120px;color:var(--wine)}
+.names{font:700 62px/.95 'Tangerine',cursive;color:#7a1c28}.date{font-size:62px;line-height:1;color:#7a1c28}
+.script{font-family:'Tangerine',cursive;font-weight:700}
+.lamp{position:absolute;width:40px;height:150px;top:0;transform-origin:50% 0;animation:swing 4s ease-in-out infinite alternate;pointer-events:none}
+.l1{left:6%;top:30px}.r1{right:6%;top:30px;animation-delay:-2s}.l2{left:19%;width:28px;height:105px;top:8px;animation-delay:-1s}.r2{right:19%;width:28px;height:105px;top:8px;animation-delay:-3s}
+@keyframes swing{from{transform:rotate(-4deg)}to{transform:rotate(4deg)}}
+.fans svg{position:absolute;pointer-events:none}.f1{width:118px;height:118px;left:-30px;bottom:14px}.f2{width:88px;height:88px;left:52px;bottom:-14px}.f3{width:92px;height:92px;right:-26px;bottom:24px}.f4{width:70px;height:70px;right:40px;bottom:-12px}
+.fly{position:absolute;width:44px;height:36px;animation:flap .7s ease-in-out infinite alternate,drift 7s ease-in-out infinite alternate}
+.b1{right:12%;top:30%}.b2{left:9%;top:64%;width:32px;animation-delay:0s,-3s}
+@keyframes flap{to{scale:.55 1}}@keyframes drift{to{translate:-18px -34px}}
+.who{position:relative;margin:0;width:100%;border-radius:200px 200px 10px 10px;background:#f7ecd4;border:2px solid #c9a35a;padding:120px 20px 110px}
+</style><div class="door"><svg class="lamp l1"><use href="#lamp"/></svg><svg class="lamp l2"><use href="#lamp"/></svg><svg class="lamp r1"><use href="#lamp"/></svg><svg class="lamp r2"><use href="#lamp"/></svg><svg class="fly b1"><use href="#fly"/></svg><svg class="fly b2"><use href="#fly"/></svg>
+<p class="ar" style="font-size:36px">أَهْلًا وَسَهْلًا</p><p class="small">To the Nikkah of</p>
+<h1 class="names rise">Fathima<br>&amp;<br>Savad</h1><hr><p class="date">03</p><p class="small">January 2027</p><hr>
+<p style="font-family:'Noto Serif Malayalam',serif;font-size:16px">ഫാത്തിമ &amp; സവാദ്</p><p class="small">Scroll ↓</p><div class="fans"><svg class="f1"><use href="#fanA"/></svg><svg class="f2"><use href="#fanB"/></svg><svg class="f3"><use href="#fanA"/></svg><svg class="f4"><use href="#fanB"/></svg></div></div></section>
+<section class="dark"><p class="ar gold rise">بِسْمِ ٱللَّهِ ٱلرَّحْمَـٰنِ ٱلرَّحِيمِ</p></section>
+
+<section><p class="small rise">Together with their families</p><hr>
+<p class="rise">With the blessings of Allah, we warmly invite you and your family to join us and pray for the couple.</p>
+<p class="ar rise">وَمِنْ آيَاتِهِ أَنْ خَلَقَ لَكُم مِّنْ أَنفُسِكُمْ أَزْوَاجًا لِّتَسْكُنُوا إِلَيْهَا وَجَعَلَ بَيْنَكُم مَّوَدَّةً وَرَحْمَةً</p>
+<p class="rise"><i>“He created spouses for you from among yourselves, so that you may find peace in them, and placed love and mercy between you.”</i><br><span class="small">Quran 30:21</span></p></section>
+
+<section class="rug"><div class="door who"><svg class="lamp l1"><use href="#lamp"/></svg><svg class="lamp l2"><use href="#lamp"/></svg><svg class="lamp r1"><use href="#lamp"/></svg><svg class="lamp r2"><use href="#lamp"/></svg><p class="small">The Bride</p><p class="names rise">Fathima</p><hr><p class="small">The Groom</p><p class="names rise">Savad</p><div class="fans"><svg class="f1"><use href="#fanA"/></svg><svg class="f2"><use href="#fanB"/></svg><svg class="f3"><use href="#fanA"/></svg><svg class="f4"><use href="#fanB"/></svg></div></div></section>
+<style>
+.card{width:100%;border:1px solid var(--gold);border-radius:180px 180px 16px 16px;padding:58px 18px 30px;display:flex;flex-direction:column;align-items:center;gap:8px;background:#fffaf1;color:var(--wine)}
+.big{font-size:76px;line-height:1;font-weight:600}
+</style>
+<section class="dark"><p class="script gold rise">Save the Date</p>
+<div class="card rise"><p class="small">Sunday</p><p class="big">03</p><p class="small">January 2027</p><hr>
+<p><b>Nikkah · 11:00 AM</b><br>Thuruth Juma Masjid</p><hr>
+<p><b>Lunch · 11:30 AM</b><br>TMJ Auditorium<br>Thuruth, Aluva, Chowwara</p></div>
+<a class="btn" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Thuruth+Juma+Masjid+Chowwara+Aluva">View Location</a>
+<a class="btn" target="_blank" rel="noopener" href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=Fathima+%26+Savad+Nikkah&dates=20270103T053000Z/20270103T083000Z&location=Thuruth+Juma+Masjid,+Chowwara,+Aluva&details=Nikkah+11:00+AM,+Lunch+11:30+AM+at+TMJ+Auditorium">Add to Calendar</a></section>
+
+<style>
+.count{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;width:100%}
+.count div{background:var(--wine);color:var(--cream);border-radius:40px 40px 10px 10px;padding:18px 0 10px}
+.count b{display:block;font-size:30px;color:var(--gold);font-variant-numeric:tabular-nums}.count span{font-size:13px}
+</style>
+<section><p class="script rise">Counting Down</p><div class="count rise">
+<div><b id="d">–</b><span>Days</span></div><div><b id="h">–</b><span>Hours</span></div><div><b id="m">–</b><span>Minutes</span></div><div><b id="s">–</b><span>Seconds</span></div></div></section>
+
+<style>
+.scratch{position:relative;width:280px;height:170px;border-radius:16px;overflow:hidden;background:#fffaf1;border:1px solid var(--gold);display:flex;flex-direction:column;justify-content:center;color:var(--wine)}
+canvas{position:absolute;inset:0;width:100%;height:100%;touch-action:none;cursor:grab}
+</style>
+<section class="dark"><p class="script gold rise">Scratch to Reveal</p>
+<div class="scratch rise"><p class="script" style="font-size:36px">In sha Allah</p><p>See you on 3rd January!<br>Your presence makes it special.</p><canvas id="c" width="280" height="170" aria-label="Scratch to reveal"></canvas></div></section>
+
+<section><p class="ar rise">بَارَكَ اللَّهُ لَكُمَا وَبَارَكَ عَلَيْكُمَا وَجَمَعَ بَيْنَكُمَا فِي خَيْرٍ</p><hr>
+<p class="script rise">Fathima &amp; Savad</p><p class="small">03 January 2027 · 11:00 AM</p><p><i>Your duas are our greatest gift.</i></p></section>
+</main>
+
+<script>
+const $=i=>document.getElementById(i),root=document.documentElement;
+root.style.overflow='hidden';
+const song=new Audio('song.mp3');song.loop=true;
+function music(){$('mute').hidden=false;song.play().catch(()=>$('mute').textContent='🔇')}
+$('mute').onclick=()=>{song.paused?song.play():song.pause()};
+song.onplay=()=>$('mute').textContent='♫';song.onpause=()=>$('mute').textContent='🔇';
+document.addEventListener('visibilitychange',()=>{if(document.hidden)song.pause()});
+function petals(){for(let i=0;i<14;i++){const p=document.createElement('i');p.className='petal';p.style.cssText=`${i%2?'background:#d8b46a;border-radius:2px;height:7px;':''}left:${Math.random()*100}vw;opacity:.7;animation-duration:${7+Math.random()*7}s;animation-delay:${Math.random()*6}s`;document.body.append(p)}}
+$('open').onclick=()=>{$('open').disabled=true;$('cover').classList.add('open');music();setTimeout(()=>document.querySelector('section').classList.add('seen'),900);setTimeout(()=>{$('cover').classList.add('gone');root.style.overflow='';petals()},2500)};
+const io=new IntersectionObserver(es=>es.forEach(e=>e.isIntersecting&&e.target.classList.add('seen')),{threshold:.25});
+document.querySelectorAll('section').forEach((s,i)=>i&&io.observe(s));
+function tick(){let t=Math.max(0,Date.parse('2027-01-03T11:00:00+05:30')-Date.now())/1000|0;
+$('d').textContent=t/86400|0;$('h').textContent=(t/3600|0)%24;$('m').textContent=(t/60|0)%60;$('s').textContent=t%60}
+tick();setInterval(tick,1000);
+const c=$('c'),x=c.getContext('2d'),g=x.createLinearGradient(0,0,280,170);
+g.addColorStop(0,'#a8813a');g.addColorStop(.5,'#f0d595');g.addColorStop(1,'#a8813a');
+x.fillStyle=g;x.fillRect(0,0,280,170);x.fillStyle='#3d0c15';x.font='600 22px serif';x.textAlign='center';x.fillText('✦ Scratch here ✦',140,92);
+let down=false,n=0;
+function rub(e){if(!down)return;const r=c.getBoundingClientRect();x.globalCompositeOperation='destination-out';x.beginPath();x.arc((e.clientX-r.left)*280/r.width,(e.clientY-r.top)*170/r.height,22,0,7);x.fill();if(++n>60)c.style.display='none'}
+c.onpointerdown=e=>{down=true;c.setPointerCapture(e.pointerId);rub(e)};c.onpointermove=rub;c.onpointerup=()=>down=false;
+</script></body></html>
